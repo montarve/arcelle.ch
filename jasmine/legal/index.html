@@ -6,6 +6,10 @@
 <meta name="robots" content="noindex">
 <title>Legal notice and privacy | Arcelle · Genève</title>
 <meta name="theme-color" content="#fdfcfa">
+<link rel="alternate" hreflang="en" href="https://arcelle.ch/jasmine/legal/">
+<link rel="alternate" hreflang="fr" href="https://arcelle.ch/fr/jasmine/legal/">
+<link rel="alternate" hreflang="de" href="https://arcelle.ch/de/jasmine/legal/">
+<link rel="alternate" hreflang="x-default" href="https://arcelle.ch/jasmine/legal/">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../../assets/favicon.ico" sizes="any">
 <style>
@@ -16,29 +20,63 @@
 body { margin: 0; background: var(--paper); color: var(--encre); font: 400 1rem/1.7 var(--sans); }
 a { color: inherit; text-underline-offset: 4px; text-decoration-color: var(--laiton); }
 :focus-visible { outline: 2px solid #7d6836; outline-offset: 3px; }
-header { padding: 18px 20px; text-align: center; box-shadow: 0 1px 0 rgba(43, 29, 34, .14); }
+header { position: relative; padding: 18px 20px; text-align: center; box-shadow: 0 1px 0 rgba(43, 29, 34, .14); }
+.lang-switch { position: absolute; right: clamp(20px, 3.4vw, 48px); top: 50%; transform: translateY(-50%); display: flex; align-items: center; gap: .5em; font-size: .72rem; letter-spacing: .14em; color: var(--sub); }
+.lang-switch a { text-decoration: none; padding-bottom: 2px; border-bottom: 1px solid transparent; }
+.lang-switch a:hover { color: var(--encre); }
+.lang-switch a[aria-current="true"] { color: var(--encre); border-bottom-color: var(--laiton); }
+.lang-switch span { color: var(--laiton); }
 header img { height: 34px; width: auto; display: inline-block; vertical-align: middle; }
 main { max-width: 680px; margin: 0 auto; padding: clamp(48px, 8vw, 96px) 20px; }
 h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.04; margin: 0; letter-spacing: .01em; }
 h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); margin-bottom: 28px; }
 h2 { font-size: 1.8rem; margin: 56px 0 14px; }
 p { margin: 0 0 14px; }
+h3 { font-family: var(--sans); font-size: .9375rem; font-weight: 600; margin: 26px 0 6px; }
+.legal p, .legal li { font-size: .9375rem; }
+section[id] { scroll-margin-top: 24px; }
+.contents { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: .8125rem; color: var(--sub); margin: -8px 0 36px; }
 .todo { background: var(--creme); border-left: 2px solid var(--laiton); padding: 14px 18px; margin: 18px 0; color: var(--encre); }
 footer { background: var(--nuit); color: #b3a59a; text-align: center; padding: 28px 20px; font-size: .875rem; }
 footer a { color: #f3ede2; text-decoration-color: #c4a672; }
 </style>
 </head>
 <body>
-<header><a href="../../" aria-label="Arcelle, Genève: home"><img src="../../assets/arcelle-wordmark-small-encre-transparent.svg" alt="Arcelle" width="1292" height="268"></a></header>
-<main>
+<header>
+  <a href="../../" aria-label="Arcelle, Genève: home"><img src="../../assets/arcelle-wordmark-small-encre-transparent.svg" alt="Arcelle" width="1292" height="268"></a>
+  <nav class="lang-switch" aria-label="Language">
+    <a href="./" hreflang="en" lang="en" aria-current="true">EN</a><span aria-hidden="true">·</span><a href="../../fr/jasmine/legal/" hreflang="fr" lang="fr">FR</a><span aria-hidden="true">·</span><a href="../../de/jasmine/legal/" hreflang="de" lang="de">DE</a>
+  </nav>
+</header>
+<main class="legal">
   <h1>Legal notice</h1>
-  <p><strong>Arcelle SA</strong><br>Genève, Switzerland<br><a href="mailto:contact@arcelle.ch">contact@arcelle.ch</a></p>
-  <!-- TODO(Ez): Arcelle SA is to be founded in mid-January 2027. Fill in the registered seat, UID and commercial register entry once the company is registered. Do not invent them. -->
-  <p class="todo"><strong>[To be completed after registration]</strong><br>Registered seat: [address, Genève]<br>Company number (UID): [CHE-xxx.xxx.xxx]<br>Commercial register: Geneva<br>VAT number: [if applicable]</p>
+  <nav class="contents" aria-label="On this page"><a href="#legal">Legal notice</a><a href="#privacy">Privacy</a><a href="#terms">Terms of sale</a></nav>
 
-  <h2>Privacy</h2>
-  <p>This website does not use cookies or analytics. The enquiry form opens your own email app, and no information is sent until you send that email. We use enquiry details only to reply to you.</p>
-  <p>Questions about your data: <a href="mailto:contact@arcelle.ch">contact@arcelle.ch</a>.</p>
+  <section id="legal">
+  <p>This website is operated by:</p>
+  <p><strong>Arcelle SA</strong><br>[Street, No.], [Postcode] Geneva, Switzerland<br><a href="mailto:contact@arcelle.ch">contact@arcelle.ch</a></p>
+  <!-- TODO(Ez): Arcelle SA is to be founded in mid-January 2027. Fill in the registered seat, UID, telephone and authorised representative once the company is registered. Do not invent them. -->
+  <p class="todo"><strong>[To be completed after registration]</strong><br>Registered seat: [address, Genève]<br>Telephone: [+41 …]<br>Authorised representative: [Name, function]<br>Commercial register: Canton of Geneva<br>Company number (UID): [CHE-xxx.xxx.xxx]<br>VAT number: [if applicable]</p>
+
+  <h3>Disclaimer</h3>
+  <p>The content of this website is provided for general information to professional buyers. It does not constitute an offer and may be changed at any time without notice. Although we take care to keep it accurate, we give no warranty as to its completeness or accuracy. Links to third-party websites are outside our control. All texts, images and trademarks on this site belong to Arcelle SA or are used with permission; reproduction requires our prior written consent. Photo credits: <a href="../#photographs">see the Jasmine absolute page</a>.</p>
+  </section>
+
+  <section id="privacy">
+  <h2>Privacy notice</h2>
+  <p><strong>Controller:</strong> Arcelle SA, [address], Geneva, Switzerland, <a href="mailto:contact@arcelle.ch">contact@arcelle.ch</a>.</p>
+  <p><strong>What we collect.</strong> (a) When you email us or use the enquiry link, which opens your email programme, we receive your name, company, contact details and the content of your message. (b) When you visit the site, our hosting provider automatically processes technical data (IP address, date and time, page requested, browser) in server logs to deliver and secure the site. We use no cookies, analytics or tracking tools. Fonts are hosted on our own server.</p>
+  <p><strong>Purpose and basis.</strong> We use enquiry data to answer you, prepare quotations and manage business relationships. This is pre-contractual and contractual processing, based on our legitimate interest (Art. 31 FADP; Art. 6(1)(b) and (f) GDPR where applicable). We use log data for security and operation (legitimate interest).</p>
+  <p><strong>Recipients and abroad.</strong> Our email provider, Proton AG (Switzerland), and our website host, GitHub Inc. (USA), process data on our behalf. [Placeholder: state whether the USA is recognised by the Swiss Federal Council as providing adequate data protection and, if not, the safeguard relied on, such as the Swiss-U.S. Data Privacy Framework or standard contractual clauses.] We do not sell your data.</p>
+  <p><strong>Retention.</strong> We keep enquiries for as long as needed for the purpose, and business correspondence for up to 10 years (CO art. 958f). [Host log retention per provider.]</p>
+  <p><strong>Your rights.</strong> You may request access, rectification, deletion or data portability, and object to processing, by contacting us at the address above. You may complain to the Federal Data Protection and Information Commissioner (FDPIC) and, if you are in the EU/EEA, to your local supervisory authority.</p>
+  <p><strong>Changes.</strong> We may update this notice; the current version is published here. Version: [date].</p>
+  </section>
+
+  <section id="terms">
+  <h2>Terms of sale</h2>
+  <p>All quotations, orders and deliveries are governed exclusively by the General Terms of Sale of Arcelle SA, which form part of every contract and are sent with each quotation. The buyer’s terms do not apply unless we accept them in writing. Our General Terms of Sale are available on request from <a href="mailto:contact@arcelle.ch">contact@arcelle.ch</a>.</p>
+  </section>
 </main>
 <footer><a href="../">Back to Jasmine absolute</a> · Arcelle SA, Genève</footer>
 </body>
