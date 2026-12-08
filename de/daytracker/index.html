@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- TODO(Ez): remove noindex, and replace the App Store line with Apple's official badge and link, once DayTracker is live -->
+<meta name="robots" content="noindex">
+<title>DayTracker: Ihre Tage pro Land, auf Ihrem iPhone</title>
+<meta name="description" content="DayTracker zählt die Tage, die Sie in jedem Land verbringen – für Schengen, die steuerliche Ansässigkeit und Visa. Privat von Grund auf: kein Konto, keine Cloud.">
+<meta name="theme-color" content="#fdfcfa">
+<link rel="alternate" hreflang="en" href="https://arcelle.ch/daytracker/">
+<link rel="alternate" hreflang="fr" href="https://arcelle.ch/fr/daytracker/">
+<link rel="alternate" hreflang="de" href="https://arcelle.ch/de/daytracker/">
+<link rel="alternate" hreflang="x-default" href="https://arcelle.ch/daytracker/">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../assets/favicon-180.png">
+<style>
+@font-face { font-family: "Italiana"; src: url("../../assets/Italiana-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Hanken Grotesk"; src: url("../../assets/fonts/hanken-grotesk.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+:root { --paper: #fdfcfa; --creme: #f3ede2; --encre: #2b1d22; --laiton: #a98b5a; --sub: #7d6d66; --nuit: #1b1416; --serif: "Italiana", "Times New Roman", serif; --sans: "Hanken Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif; color-scheme: light; }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--encre); font: 400 1rem/1.7 var(--sans); }
+a { color: inherit; text-underline-offset: 4px; text-decoration-color: var(--laiton); }
+:focus-visible { outline: 2px solid #7d6836; outline-offset: 3px; }
+header { position: relative; padding: 18px 20px; text-align: center; box-shadow: 0 1px 0 rgba(43, 29, 34, .14); }
+.lang-switch { position: absolute; right: clamp(20px, 3.4vw, 48px); top: 50%; transform: translateY(-50%); display: flex; align-items: center; gap: .5em; font-size: .72rem; letter-spacing: .14em; color: var(--sub); }
+.lang-switch a { text-decoration: none; padding-bottom: 2px; border-bottom: 1px solid transparent; }
+.lang-switch a:hover { color: var(--encre); }
+.lang-switch a[aria-current="true"] { color: var(--encre); border-bottom-color: var(--laiton); }
+.lang-switch span { color: var(--laiton); }
+header img { height: 34px; width: auto; display: inline-block; vertical-align: middle; }
+main { max-width: 680px; margin: 0 auto; padding: clamp(48px, 8vw, 96px) 20px; }
+h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.04; margin: 0; letter-spacing: .01em; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); margin-bottom: 28px; }
+h2 { font-size: 1.8rem; margin: 56px 0 14px; }
+p { margin: 0 0 14px; }
+h3 { font-family: var(--sans); font-size: .9375rem; font-weight: 600; margin: 26px 0 6px; }
+.legal p, .legal li { font-size: .9375rem; }
+section[id] { scroll-margin-top: 24px; }
+.contents { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: .8125rem; color: var(--sub); margin: -8px 0 36px; }
+.todo { background: var(--creme); border-left: 2px solid var(--laiton); padding: 14px 18px; margin: 18px 0; color: var(--encre); }
+.hero { text-align: center; }
+.hero img { width: 104px; height: 104px; border-radius: 23px; box-shadow: 0 10px 30px rgba(43, 29, 34, .16); }
+.hero h1 { margin: 24px 0 10px; }
+.lead { font-size: 1.125rem; color: var(--sub); max-width: 34em; margin: 0 auto 22px; }
+.store { display: inline-block; padding: 10px 22px; border: 1px solid var(--laiton); border-radius: 999px; font-size: .875rem; letter-spacing: .06em; color: var(--sub); }
+.features { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 22px; }
+.features strong { display: block; font-weight: 600; }
+.features span { color: var(--sub); font-size: .9375rem; }
+.panel { background: var(--creme); padding: 22px 24px; margin: 18px 0; }
+.faq h3 { margin-top: 22px; }
+.faq p { font-size: .9375rem; }
+.note { font-size: .8125rem; color: var(--sub); }
+footer { background: var(--nuit); color: #b3a59a; text-align: center; padding: 28px 20px; font-size: .875rem; }
+footer a { color: #f3ede2; text-decoration-color: #c4a672; }
+</style>
+</head>
+<body>
+<header>
+  <a href="../../" aria-label="Arcelle, Genf: Startseite"><img src="../../assets/arcelle-wordmark-small-encre-transparent.svg" alt="Arcelle" width="1292" height="268"></a>
+  <nav class="lang-switch" aria-label="Sprache">
+    <a href="../../daytracker/" hreflang="en" lang="en">EN</a><span aria-hidden="true">·</span><a href="../../fr/daytracker/" hreflang="fr" lang="fr">FR</a><span aria-hidden="true">·</span><a href="./" hreflang="de" lang="de" aria-current="true">DE</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <img src="../../daytracker/icon.png" alt="" width="104" height="104">
+    <h1>DayTracker</h1>
+    <p class="lead">Ihre Tage in jedem Land.<br>DayTracker zählt die Tage, die Sie in jedem Land verbringen – für die Schengen-Regel 90/180, Tests zur steuerlichen Ansässigkeit und Visa. Ihr Reiseverlauf bleibt auf Ihrem iPhone.</p>
+    <!-- TODO(Ez): App Store link -->
+    <p class="store">Bald im App Store</p>
+  </section>
+
+  <section id="features">
+  <h2>Was die App kann</h2>
+  <ul class="features">
+    <li><strong>Zeichnet selbst auf</strong><span>Mit Ihrer Erlaubnis erkennt die Ortung das Land, in dem Sie sind. Sie tippen nie ein Datum ein.</span></li>
+    <li><strong>Privat von Grund auf</strong><span>Kein Konto, keine Cloud, kein Tracking. Das Protokoll bleibt auf Ihrem iPhone.</span></li>
+    <li><strong>Verbleibende Tage auf einen Blick</strong><span>Schengen und die veröffentlichten Tageszählungen zur steuerlichen Ansässigkeit, jede nach ihrer eigenen Regel, mit den Tagen, die Ihnen bleiben.</span></li>
+    <li><strong>Berichte und Hinweise</strong><span>Ein PDF-Bericht für Ihre Beraterin oder Ihren Berater, Exporte als CSV und JSON und ein Hinweis, bevor Sie eine Grenze erreichen.</span></li>
+    <li><strong>Demo-Modus</strong><span>Sehen Sie, wie die App nach einem Reisejahr aussieht, ohne Ihr eigenes Protokoll zu verändern.</span></li>
+  </ul>
+  </section>
+
+  <section id="pricing">
+  <h2>Eine Gratiswoche, dann ein Abo</h2>
+  <p>Die ersten 7 Tage ist alles gratis – ohne Anmeldung und ohne Zahlungsangaben. Danach wählen Sie ein Jahres- oder Monatsabo oder einen einmaligen Kauf auf Lebenszeit. Die Preise sehen Sie im App Store in Ihrer Währung.</p>
+  </section>
+
+  <section id="support" class="faq">
+  <h2>Support</h2>
+  <h3>Warum wird kein Land aufgezeichnet?</h3>
+  <p>Prüfen Sie in den Einstellungen, ob DayTracker auf den Standort zugreifen darf. Wählen Sie <em>Immer</em>, damit Länder auch bei geschlossener App aufgezeichnet werden. Sie können einen Aufenthalt auch von Hand in der Zeitleiste erfassen.</p>
+  <h3>Wie übertrage ich mein Protokoll auf ein neues iPhone?</h3>
+  <p>Ihr Protokoll ist Teil der normalen Sicherung Ihres iPhone. Sie können in der App auch <em>Einstellungen › Sicherung und Wiederherstellung</em> verwenden, um eine Datei mit optionaler Passphrase zu speichern und sie auf dem neuen iPhone wiederherzustellen.</p>
+  <h3>Wie kündige ich mein Abo?</h3>
+  <p>Öffnen Sie auf dem iPhone <em>Einstellungen › Apple Account › Abonnements</em> oder in der App <em>Einstellungen › DayTracker Pro › Abo verwalten</em>. Kündigen Sie spätestens 24 Stunden vor Ende des Zeitraums.</p>
+  <h3>Ich habe DayTracker Pro auf einem anderen iPhone gekauft.</h3>
+  <p>Tippen Sie auf dem Abo-Bildschirm auf <em>Käufe wiederherstellen</em>, angemeldet mit demselben Apple Account.</p>
+  <h3>Wie lösche ich meine Daten?</h3>
+  <p>Wählen Sie in der App <em>Einstellungen › Alle meine Daten löschen</em> oder löschen Sie die App. Wir haben keine Kopie.</p>
+  <p class="panel">Brauchen Sie Hilfe? Schreiben Sie an <a href="mailto:contact@arcelle.ch?subject=DayTracker">contact@arcelle.ch</a>. Bitte senden Sie keine Passwörter und nicht die Passphrase Ihrer Sicherung.</p>
+  </section>
+
+  <p class="note">DayTracker dient nur der Information. Es ist keine Steuer- oder Rechtsberatung und kein Entscheid. Regeln ändern sich, und eine Zählung hängt von den Standortdaten und den Aufenthalten ab, die sie erhält. Prüfen Sie wichtige Entscheidungen mit einer Fachperson oder der zuständigen Behörde.</p>
+</main>
+<footer><a href="legal/">Impressum und Datenschutz</a> · Arcelle SA, Genf</footer>
+</body>
+</html>
